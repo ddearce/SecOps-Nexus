@@ -1,0 +1,335 @@
+
+import { ActivityTemplate } from "./types";
+
+export const ACTIVITY_TEMPLATES: ActivityTemplate[] = [
+    {
+      "ID": "ACT-001",
+      "Actividad": "Revisión de inventario de activos",
+      "Control CIS": "CIS 1.1, 1.2",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Verificar inventario completo de activos, detectar activos no autorizados, validar datos de activos registrados en Lansweeper",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe técnico de inventario",
+      "Ejecutor": "vSecOps",
+      "iconName": "Server"
+    },
+    {
+      "ID": "ACT-002",
+      "Actividad": "Auditoría de activos críticos",
+      "Control CIS": "CIS 1.3, 1.4, 1.5",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Validar descubrimiento activo/pasivo, verificar registros DHCP, confirmar integridad de datos de inventario",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Informe técnico de auditoría de activos",
+      "Ejecutor": "vSecOps",
+      "iconName": "Database"
+    },
+    {
+      "ID": "ACT-003",
+      "Actividad": "Revisión de inventario de software",
+      "Control CIS": "CIS 2.1, 2.3, 2.4",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Verificar software instalado, identificar software no autorizado, validar licenciamiento",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe técnico de software",
+      "Ejecutor": "vSecOps",
+      "iconName": "AppWindow"
+    },
+    {
+      "ID": "ACT-004",
+      "Actividad": "Implementación de allowlist de software",
+      "Control CIS": "CIS 2.5, 2.6, 2.7",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Configurar y mantener lista blanca de aplicaciones autorizadas, controlar ejecución de scripts",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Política de allowlist actualizada",
+      "Ejecutor": "vSecOps",
+      "iconName": "ShieldCheck"
+    },
+    {
+      "ID": "ACT-005",
+      "Actividad": "Escaneo de vulnerabilidades internas",
+      "Control CIS": "CIS 7.5",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Ejecutar escaneos automatizados de vulnerabilidades en red interna, analizar resultados, priorizar remediación",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe de vulnerabilidades activas",
+      "Ejecutor": "vSecOps",
+      "iconName": "ScanLine"
+    },
+    {
+      "ID": "ACT-006",
+      "Actividad": "Escaneo de vulnerabilidades externas",
+      "Control CIS": "CIS 7.6",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Ejecutar escaneos de vulnerabilidades en activos expuestos externamente",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe de vulnerabilidades externas",
+      "Ejecutor": "vSecOps",
+      "iconName": "Globe"
+    },
+    {
+      "ID": "ACT-007",
+      "Actividad": "Remediación de vulnerabilidades críticas",
+      "Control CIS": "CIS 7.7",
+      "Dominio": "Respond",
+      "Descripción de la Actividad": "Coordinar parches y remediaciones de vulnerabilidades según criticidad, seguimiento hasta cierre",
+      "Frecuencia": "Continua",
+      "Tipo de Entregable": "Reporte de remediación",
+      "Ejecutor": "vSecOps",
+      "iconName": "Wrench"
+    },
+    {
+      "ID": "ACT-008",
+      "Actividad": "Revisión de logs de seguridad",
+      "Control CIS": "CIS 8.11",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Analizar logs de eventos de seguridad, detectar anomalías, investigar actividades sospechosas",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe de revisión de eventos",
+      "Ejecutor": "vSecOps",
+      "iconName": "ScrollText"
+    },
+    {
+      "ID": "ACT-009",
+      "Actividad": "Monitoreo de logs FortiAnalyzer",
+      "Control CIS": "CIS 8.1, 8.2",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Revisar eventos de firewall, analizar tráfico bloqueado/permitido, detectar patrones anómalos",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe de eventos FortiAnalyzer",
+      "Ejecutor": "vSecOps",
+      "iconName": "Activity"
+    },
+    {
+      "ID": "ACT-010",
+      "Actividad": "Revisión de alertas antimalware",
+      "Control CIS": "CIS 10.1, 10.2, 10.6",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Analizar alertas de antimalware, investigar detecciones, verificar estado de actualizaciones",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Informe de revisión antivirus",
+      "Ejecutor": "vSecOps",
+      "iconName": "Bug"
+    },
+    {
+      "ID": "ACT-011",
+      "Actividad": "Verificación de cobertura antimalware",
+      "Control CIS": "CIS 10.1",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Verificar instalación y estado de antimalware en todos los endpoints, remediar gaps de cobertura",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Reporte de cobertura antimalware",
+      "Ejecutor": "vSecOps",
+      "iconName": "Shield"
+    },
+    {
+      "ID": "ACT-012",
+      "Actividad": "Campañas de phishing simulado",
+      "Control CIS": "CIS 14.2",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Ejecutar campañas de phishing simulado, analizar resultados, entrenar usuarios que fallen",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Informe de concienciación",
+      "Ejecutor": "vSecOps",
+      "iconName": "MailWarning"
+    },
+    {
+      "ID": "ACT-013",
+      "Actividad": "Seguimiento de entrenamientos obligatorios",
+      "Control CIS": "CIS 14.1, 14.9",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Monitorear cumplimiento de entrenamientos de seguridad, identificar usuarios con bajo cumplimiento",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Reporte de cumplimiento de entrenamiento",
+      "Ejecutor": "vSecOps",
+      "iconName": "GraduationCap"
+    },
+    {
+      "ID": "ACT-014",
+      "Actividad": "Revisión de procedimientos de respuesta a incidentes",
+      "Control CIS": "CIS 17.4, 17.8",
+      "Dominio": "Respond",
+      "Descripción de la Actividad": "Actualizar playbooks de respuesta, revisar lecciones aprendidas, mejorar procedimientos",
+      "Frecuencia": "Trimestral",
+      "Tipo de Entregable": "Playbooks actualizados",
+      "Ejecutor": "vCISO",
+      "iconName": "BookOpen"
+    },
+    {
+      "ID": "ACT-015",
+      "Actividad": "Simulacros de respuesta a incidentes",
+      "Control CIS": "CIS 17.7",
+      "Dominio": "Respond",
+      "Descripción de la Actividad": "Ejecutar ejercicios de mesa y simulacros de respuesta a incidentes con el equipo",
+      "Frecuencia": "Anual",
+      "Tipo de Entregable": "Informe de simulacro",
+      "Ejecutor": "vCISO & vSecOps",
+      "iconName": "Siren"
+    },
+    {
+      "ID": "ACT-016",
+      "Actividad": "Monitoreo de threat intelligence",
+      "Control CIS": "CIS 7.1",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Revisar fuentes de threat intelligence, actualizar indicadores de compromiso, ajustar defensas",
+      "Frecuencia": "Semanal",
+      "Tipo de Entregable": "Boletín de amenazas",
+      "Ejecutor": "vSecOps",
+      "iconName": "Radar"
+    },
+    {
+      "ID": "ACT-017",
+      "Actividad": "Revisión de configuraciones de seguridad",
+      "Control CIS": "CIS 4.1, 4.2",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Auditar configuraciones de seguridad en sistemas críticos según benchmarks CIS",
+      "Frecuencia": "Trimestral",
+      "Tipo de Entregable": "Informe de compliance de configuración",
+      "Ejecutor": "vSecOps",
+      "iconName": "Settings2"
+    },
+    {
+      "ID": "ACT-018",
+      "Actividad": "Gestión de accesos privilegiados",
+      "Control CIS": "CIS 5.4, 6.5",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Revisar cuentas administrativas, verificar MFA, auditar privilegios excesivos",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Reporte de auditoría de accesos",
+      "Ejecutor": "vSecOps",
+      "iconName": "Key"
+    },
+    {
+      "ID": "ACT-019",
+      "Actividad": "Backup y recovery testing",
+      "Control CIS": "CIS 11.5",
+      "Dominio": "Recover",
+      "Descripción de la Actividad": "Verificar integridad de backups, probar procedimientos de restauración",
+      "Frecuencia": "Trimestral",
+      "Tipo de Entregable": "Informe de pruebas de backup",
+      "Ejecutor": "vSecOps",
+      "iconName": "Save"
+    },
+    {
+      "ID": "ACT-020",
+      "Actividad": "Evaluación de proveedores críticos",
+      "Control CIS": "CIS 15.5",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Auditar seguridad de proveedores críticos, revisar contratos, evaluar riesgos de terceros",
+      "Frecuencia": "Semestral",
+      "Tipo de Entregable": "Informe de evaluación de proveedores",
+      "Ejecutor": "vCISO",
+      "iconName": "Building2"
+    },
+    {
+      "ID": "ACT-021",
+      "Actividad": "Análisis de tendencias de amenazas",
+      "Control CIS": "CIS 7.1, 13.11",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Analizar patrones de ataques, correlacionar eventos, identificar tendencias emergentes en el panorama de amenazas",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Informe de inteligencia de amenazas",
+      "Ejecutor": "vCISO & vSecOps",
+      "iconName": "LineChart"
+    },
+    {
+      "ID": "ACT-022",
+      "Actividad": "Tuning de reglas de detección",
+      "Control CIS": "CIS 13.11",
+      "Dominio": "Detect",
+      "Descripción de la Actividad": "Ajustar umbrales de alertas, reducir falsos positivos, optimizar reglas de correlación de eventos",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Reporte de fine tuning",
+      "Ejecutor": "vSecOps",
+      "iconName": "Sliders"
+    },
+    {
+      "ID": "ACT-023",
+      "Actividad": "Validación de controles de seguridad",
+      "Control CIS": "CIS 18.4",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Verificar efectividad de controles implementados, identificar gaps, validar configuraciones",
+      "Frecuencia": "Trimestral",
+      "Tipo de Entregable": "Informe de validación de controles",
+      "Ejecutor": "vCISO",
+      "iconName": "ClipboardCheck"
+    },
+    {
+      "ID": "ACT-024",
+      "Actividad": "Gestión de indicadores de rendimiento",
+      "Control CIS": "General",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Calcular KPIs de seguridad, medir MTTR, MTTD, generar métricas para gerencia",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Dashboard de KPIs de seguridad",
+      "Ejecutor": "vCISO",
+      "iconName": "BarChart3"
+    },
+    {
+      "ID": "ACT-025",
+      "Actividad": "Revisión de políticas de seguridad",
+      "Control CIS": "CIS 17.4",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Actualizar políticas de seguridad, procedimientos operativos, documentación técnica",
+      "Frecuencia": "Semestral",
+      "Tipo de Entregable": "Políticas actualizadas",
+      "Ejecutor": "vCISO",
+      "iconName": "FileText"
+    },
+    {
+      "ID": "ACT-026",
+      "Actividad": "Auditoría de compliance CIS",
+      "Control CIS": "General CIS",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Evaluar cumplimiento con controles CIS, identificar brechas, generar plan de mejora",
+      "Frecuencia": "Trimestral",
+      "Tipo de Entregable": "Informe de auditoría CIS",
+      "Ejecutor": "vCISO",
+      "iconName": "CheckSquare"
+    },
+    {
+      "ID": "ACT-027",
+      "Actividad": "Gestión de excepciones de seguridad",
+      "Control CIS": "CIS 2.2, 4.7",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Documentar y aprobar excepciones a políticas de seguridad, revisar periódicamente",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Registro de excepciones",
+      "Ejecutor": "vCISO & vSecOps",
+      "iconName": "Unlock"
+    },
+    {
+      "ID": "ACT-028",
+      "Actividad": "Comunicación ejecutiva de seguridad",
+      "Control CIS": "General",
+      "Dominio": "Identify",
+      "Descripción de la Actividad": "Preparar reportes ejecutivos, presentar métricas a la gerencia, comunicar riesgos principales",
+      "Frecuencia": "Mensual",
+      "Tipo de Entregable": "Informe ejecutivo mensual",
+      "Ejecutor": "vCISO",
+      "iconName": "Presentation"
+    },
+    {
+      "ID": "ACT-029",
+      "Actividad": "Coordinación con equipos de TI",
+      "Control CIS": "General",
+      "Dominio": "Respond",
+      "Descripción de la Actividad": "Coordinar remediaciones con equipos técnicos, seguimiento de implementaciones",
+      "Frecuencia": "Continua",
+      "Tipo de Entregable": "Actas de coordinación",
+      "Ejecutor": "vSecOps",
+      "iconName": "Users2"
+    },
+    {
+      "ID": "ACT-030",
+      "Actividad": "Revisión de arquitectura de seguridad",
+      "Control CIS": "CIS 12.2, 13.4",
+      "Dominio": "Protect",
+      "Descripción de la Actividad": "Evaluar arquitectura de seguridad, segmentación de red, controles perimetrales",
+      "Frecuencia": "Semestral",
+      "Tipo de Entregable": "Informe de arquitectura de seguridad",
+      "Ejecutor": "vSecOps",
+      "iconName": "Network"
+    }
+];
